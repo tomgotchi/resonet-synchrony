@@ -1,0 +1,6 @@
+praw
+requests
+pandas
+scikit-learn
+vaderSentiment
+matplotlib
